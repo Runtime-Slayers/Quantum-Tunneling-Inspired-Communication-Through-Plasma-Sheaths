@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "BREAKTHROUGH 02: Atmospheric Re-entry Plasma Sheath Communication Using Quantum Tunneling Analogy"
+authors:
+  - family-names: "Boddu"
+    given-names: "Saran"
+    orcid: "https://orcid.org/0009-0006-4010-050X"
+    affiliation: "Amrita School of Artificial Intelligence, Amrita Vishwa Vidyapeetham, Coimbatore"
+  - name: "Anti"
+  - name: "B. Rajendra Reddy"
+  - name: "Runtime Slayers Research"
+  - name: "Bhavanam Rajendra Reddy"
+version: "1.0.0"
+date-released: 2026-12-22
+license: CC-BY-NC-ND-4.0
+repository-code: "https://github.com/Runtime-Slayers/Quantum-Tunneling-Inspired-Communication-Through-Plasma-Sheaths"
+keywords:
+  - "quantum-tunneling-inspired-communication-through-plasma-sheaths"

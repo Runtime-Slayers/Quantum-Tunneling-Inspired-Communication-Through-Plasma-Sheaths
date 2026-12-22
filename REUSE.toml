@@ -1,0 +1,10 @@
+version = 1
+SPDX-PackageName = "Quantum-Tunneling-Inspired-Communication-Through-Plasma-Sheaths"
+SPDX-PackageSupplier = "Runtime-Slayers (https://github.com/Runtime-Slayers/Quantum-Tunneling-Inspired-Communication-Through-Plasma-Sheaths)"
+SPDX-PackageDownloadLocation = "https://github.com/Runtime-Slayers/Quantum-Tunneling-Inspired-Communication-Through-Plasma-Sheaths"
+
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Boddu Saran / Runtime-Slayers"
+SPDX-License-Identifier = "CC-BY-NC-ND-4.0"
